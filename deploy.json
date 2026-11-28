@@ -1,0 +1,7 @@
+{
+  "name": "git-rewind",
+  "build": "bun run build",
+  "smoke": "bun dist/cli.js --help | grep -q 'git-rewind'",
+  "bin": { "git-rewind": "dist/cli.js" },
+  "keep": 3
+}
