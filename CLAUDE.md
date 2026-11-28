@@ -63,8 +63,8 @@ src/commands/*.ts       # one file per command: snapshot, list, diff, restore, u
 - Prefer git **plumbing** (`add`/`write-tree`/`commit-tree`/`update-ref`/
   `read-tree`/`checkout-index`) over porcelain that could touch the real index/HEAD.
 - Package manager is **bun**; don't introduce npm/pnpm lockfiles (see `.gitignore`).
-- Conventional-commits for messages. Commit locally and often. Never push to
-  remote without explicit request.
+- Conventional-commits for messages. Commit locally and often, and push to
+  `main` when a change is ready (Claudia owns this repo).
 
 ## Testing (DESIGN.md §12)
 
